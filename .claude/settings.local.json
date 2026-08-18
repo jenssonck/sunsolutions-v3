@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\jenss\\\\OneDrive\\\\Bureaublad\\\\Sunsolutions website\\\\sunsolutions-v3\\\\public\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\jenss\\\\OneDrive\\\\Bureaublad\\\\Sunsolutions website\\\\sunsolutions-v3\\\\app\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\jenss\\\\OneDrive\\\\Bureaublad\\\\Sunsolutions website\\\\sunsolutions-v3\\\\components\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(pip show *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\jenss\\\\OneDrive\\\\Bureaublad\\\\Sunsolutions website\\\\sunsolutions-v3\\\\node_modules\\\\next\\\\dist\\\\docs\\\\01-app\\\\03-api-reference\" | Select-Object Name | Where-Object { $_.Name -match \"image|Image\" })",
+      "PowerShell(where.exe git 2>$null; $env:PATH)",
+      "PowerShell(New-Item *)",
+      "PowerShell(cd \"C:\\\\Users\\\\jenss\\\\OneDrive\\\\Bureaublad\\\\Sunsolutions website\\\\sunsolutions-v3\"; $env:PYTHONIOENCODING=\"utf-8\"; python docs\\\\migratie\\\\crawl.py)",
+      "PowerShell(Import-Csv *)",
+      "PowerShell(git *)"
+    ]
+  }
+}
